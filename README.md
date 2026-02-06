@@ -44,5 +44,5 @@ Acompanhe a equipe **Athena #10200**, seus projetos e participações em torneio
 ---
 
 <p align="center">
-  <em>“Aprender, compartilhar e construir juntos.”</em>
+  <em>“Gracious Professionalism”</em>
 </p>
